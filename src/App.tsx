@@ -80,7 +80,7 @@ function App() {
             <Languages className="w-6 h-6 text-zinc-400" />
           </div>
           <div>
-            <h1 className="text-xl font-medium text-zinc-100 tracking-wide">KamMuang AI Translator</h1>
+            <h1 className="text-xl font-medium text-zinc-100 tracking-wide">KamMuang Translator</h1>
             <p className="text-sm text-zinc-500">Thai ➔ English & KamMuang (Qwen2 7B)</p>
           </div>
         </div>
