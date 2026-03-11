@@ -81,7 +81,7 @@ function App() {
           </div>
           <div>
             <h1 className="text-xl font-medium text-zinc-100 tracking-wide">KamMuang Translator</h1>
-            <p className="text-sm text-zinc-500">Thai ➔ English & KamMuang (Qwen2 7B)</p>
+            <p className="text-sm text-zinc-500">Thai ➔ English & KamMuang (Qwen3 8B)</p>
           </div>
         </div>
 
